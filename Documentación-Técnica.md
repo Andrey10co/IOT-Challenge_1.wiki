@@ -16,7 +16,6 @@
 
 * **Económicas:** Se buscó utilizar componentes accesibles como Arduino, sensores de ultrasonido y de lluvia, y un buzzer para alertas.
 
-* **Regulatorias:**
 
 * **Espacio:** El prototipo debía ser compacto y resistente a condiciones de humedad y exposición prolongada.
 
