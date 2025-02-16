@@ -30,19 +30,39 @@ El sistema consta de los siguientes módulos:
 
 1.Módulo de Sensado:
 
-> * Sensor de ultrasonido: Mide la distancia entre el sensor y el nivel del agua, permitiendo detectar incrementos críticos.
-> * Sensor de lluvia: Detecta la presencia y cantidad de precipitación en la zona.
+> * Sensor de ultrasonido: Mide la distancia entre el sensor y el nivel del agua.
+
+> * Sensor de lluvia: Detecta la presencia y cantidad de precipitación.
+
 2. Módulo de Procesamiento:
 
 > * Arduino: Recibe y procesa las señales de los sensores, comparándolas con umbrales críticos predefinidos.
-3.Módulo de Alerta:
+3. Módulo de Alerta:
 
 > * Buzzer: Activa una alarma sonora en caso de crecida del agua.
 
 
 *  Diagrama de bloques (hardware y software)
+
 ## Desarrollo Teórico Modular
+
 * Criterios de diseño establecidos
+* * Niveles de Alerta según la Medición del Sensor
+* * * Alerta alta 🚨: Si la distancia detectada por el sensor es menor a 6 cm, se activa una señal de emergencia.
+* * * Alerta media ⚠️: Si la distancia está entre 6 cm y 10 cm, se activa una alerta preventiva.
+Alerta baja 🟢: Si la distancia es mayor a 10 cm, no se activa ninguna alarma.
+* * Escalado del modelo
+* * * El sensor de ultrasonido se colocó a 2 cm del tope del contenedor.
+* * * A escala del modelo, 2 cm representan 1 metro en la realidad, por lo que el umbral de desbordamiento en la simulación equivaldría a un incremento de 1 metro en un río real.
+* * Ubicacion de sensores
+* * * El sensor de ultrasonido debía estar ubicado en una zona estable y protegida contra interferencias externas como el viento o reflejos de la superficie del agua.
+* * * El sensor de lluvia debía estar expuesto a la intemperie para captar de manera precisa la cantidad de precipitación.
+
+* * Activacion del buzzer
+* * * Si el nivel del agua alcanza el umbral de alerta alta (menos de 6 cm), se activa el buzzer para emitir una señal sonora de advertencia.
+* * * La duración de la alarma y la repetición de las alertas dependen del tiempo en que se mantenga el nivel crítico.
+
+
 * Diagramas UML de la solución y módulos
 * Esquemáticos de Hardware
 
