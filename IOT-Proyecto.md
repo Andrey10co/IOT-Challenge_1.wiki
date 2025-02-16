@@ -1,6 +1,6 @@
 # IOT Proyecto 
 ## Miembros del Equipo #9
-* Santiago Navarro Kuy
+* Santiago Navarro Cuy
 * Andrey Esteban Conejo Gomez
 
 ## Caso de uso 
