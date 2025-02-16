@@ -66,7 +66,8 @@ Alerta baja 🟢: Si la distancia es mayor a 10 cm, no se activa ninguna alarma.
 * Esquemáticos de Hardware
 
 # 3. Configuración Experimental, Resultados y Análisis
-*  Descripción de pruebas realizadas
+* Descripción de pruebas realizadas
+* * Para las pruebas de funcionamiento, se elaboró un prototipo que nos permitió aumentar detenidamente el nivel del agua y comprobar la precisión del sensor ultrasónico. Las mediciones arrojadas por el sensor eran correctas, con un pequeño margen de error. En una protoboard se realizó el montaje de un display LCD y un buzzer, los cuales nos permitieron generar alertas en el momento en que se detectó un cambio considerable en el nivel del agua.
 *  Comparación de resultados esperados vs obtenidos
 # 4. Autoevaluación del Protocolo de Pruebas
 *  Análisis crítico del protocolo de pruebas
