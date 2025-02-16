@@ -45,21 +45,21 @@ El sistema consta de los siguientes módulos:
 
 ## Desarrollo Teórico Modular
 
-* Criterios de diseño establecidos
-* * Niveles de Alerta según la Medición del Sensor
-* * * Alerta alta 🚨: Si la distancia detectada por el sensor es menor a 6 cm, se activa una señal de emergencia.
-* * * Alerta media ⚠️: Si la distancia está entre 6 cm y 10 cm, se activa una alerta preventiva.
+###  Criterios de diseño establecidos
+* Niveles de Alerta según la Medición del Sensor
+* * Alerta alta 🚨: Si la distancia detectada por el sensor es menor a 6 cm, se activa una señal de emergencia.
+* * Alerta media ⚠️: Si la distancia está entre 6 cm y 10 cm, se activa una alerta preventiva.
 Alerta baja 🟢: Si la distancia es mayor a 10 cm, no se activa ninguna alarma.
-* * Escalado del modelo
-* * * El sensor de ultrasonido se colocó a 2 cm del tope del contenedor.
-* * * A escala del modelo, 2 cm representan 1 metro en la realidad, por lo que el umbral de desbordamiento en la simulación equivaldría a un incremento de 1 metro en un río real.
-* * Ubicacion de sensores
-* * * El sensor de ultrasonido debía estar ubicado en una zona estable y protegida contra interferencias externas como el viento o reflejos de la superficie del agua.
-* * * El sensor de lluvia debía estar expuesto a la intemperie para captar de manera precisa la cantidad de precipitación.
+* Escalado del modelo
+* * El sensor de ultrasonido se colocó a 2 cm del tope del contenedor.
+* * A escala del modelo, 2 cm representan 1 metro en la realidad, por lo que el umbral de desbordamiento en la simulación equivaldría a un incremento de 1 metro en un río real.
+ * Ubicacion de sensores
+* * El sensor de ultrasonido debía estar ubicado en una zona estable y protegida contra interferencias externas como el viento o reflejos de la superficie del agua.
+* * El sensor de lluvia debía estar expuesto a la intemperie para captar de manera precisa la cantidad de precipitación.
 
-* * Activacion del buzzer
-* * * Si el nivel del agua alcanza el umbral de alerta alta (menos de 6 cm), se activa el buzzer para emitir una señal sonora de advertencia.
-* * * La duración de la alarma y la repetición de las alertas dependen del tiempo en que se mantenga el nivel crítico.
+* Activacion del buzzer
+* * Si el nivel del agua alcanza el umbral de alerta alta (menos de 6 cm), se activa el buzzer para emitir una señal sonora de advertencia.
+* * La duración de la alarma y la repetición de las alertas dependen del tiempo en que se mantenga el nivel crítico.
 
 
 * Diagramas UML de la solución y módulos
