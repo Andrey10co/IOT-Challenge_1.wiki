@@ -242,3 +242,8 @@ float medirDistancia()
 * Material complementario
 # 7. Video de Validación
 📹 Enlace al video demostrativo
+
+https://github.com/user-attachments/assets/9c2d733e-2524-48f4-abb6-0049ff817c14
+
+https://github.com/user-attachments/assets/e4a1c972-552b-4d7d-935b-34d7a9f03031
+
