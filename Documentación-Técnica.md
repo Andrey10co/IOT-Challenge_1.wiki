@@ -73,17 +73,14 @@ Alerta baja 🟢: Si la distancia es mayor a 10 cm, no se activa ninguna alarma.
 * * Si el nivel del agua alcanza el umbral de alerta alta (menos de 6 cm), se activa el buzzer para emitir una señal sonora de advertencia.
 * * La duración de la alarma y la repetición de las alertas dependen del tiempo en que se mantenga el nivel crítico.
 
-* Esquemáticos de Hardware
-
-![Diagrama bloques challenge drawio](https://github.com/user-attachments/assets/50a2880c-8610-4b3d-b6f0-6de445435a71)
 
 * Diagramas UML de la solución y módulos
-
+* Esquemáticos de Hardware
 
 # 3. Configuración Experimental, Resultados y Análisis
 ## Entornos de Pruebas
 
-Las pruebas se desarrollaron en un **entorno controlado**, donde se simuló el aumento del nivel de los ríos virtiendo agua en un **recipiente** que permitió replicar, a escala, las crecidas. El sensor ultrasonico se ubico en la parte superior de este recipiente para poder calcular la distancia de este respecto al agua. El sensor de lluvia se ubi
+Las pruebas se desarrollaron en un **entorno controlado**, donde se simuló el aumento del nivel de los ríos virtiendo agua en un **recipiente** que permitió replicar, a escala, las crecidas. El sensor ultrasonico se ubico en la parte superior de este recipiente para poder calcular la distancia de este respecto al agua. El sensor de lluvia se ubico en una posicion que le permitiera estar en contacto con el agua al momento de hacer las pruebas.
 
 Este enfoque permitió:  
 - Evaluar la **efectividad** de la solución propuesta  
@@ -92,14 +89,33 @@ Este enfoque permitió:
 
 Gracias a este método, se pudo comprobar el funcionamiento del sistema antes de su implementación en un entorno real.
 
-## Descripción de pruebas realizadas
-* *Para las pruebas de funcionamiento, se elaboró un prototipo que nos permitió aumentar detenidamente el nivel del agua y comprobar la precisión del sensor ultrasónico. Las mediciones arrojadas por el sensor eran correctas, con un pequeño margen de error. En una protoboard se realizó el montaje de un display LCD y un buzzer, los cuales nos permitieron generar alertas en el momento en que se detectó un cambio considerable en el nivel del agua.
-*  Comparación de resultados esperados vs obtenidos
-# 4. Autoevaluación del Protocolo de Pruebas
-*  Análisis crítico del protocolo de pruebas
-# 5. Conclusiones
-*  Retos enfrentados
-*  Trabajo futuro
+## Descripción de pruebas realizadas  
+Para las pruebas de funcionamiento, se elaboró un prototipo que permitió aumentar progresivamente el nivel del agua y comprobar la precisión del sensor ultrasónico. Las mediciones obtenidas fueron correctas, con un pequeño margen de error. En una protoboard se montaron un display LCD y un buzzer, los cuales generaron alertas cuando se detectó un cambio considerable en el nivel del agua o la presencia de lluvia.  
+
+## Comparación de resultados esperados vs. obtenidos  
+- Durante el período de prueba, los resultados fueron acertados, logrando medir correctamente la distancia entre el agua y el sensor y, con base en ello, mostrar las alertas apropiadas, además de detectar la presencia de lluvia. La combinación de ambos sensores permitió reconocer el nivel de amenaza y su causa, ya sea lluvia u otro elemento externo.  
+- Se identificó un fallo en el sensor de lluvia, que enviaba señales cuando estaba mojado, aunque no estuviera lloviendo. Para solucionar este problema, se ajustó la resistencia del sensor, logrando una mejor precisión en la detección.  
+
+## 4. Autoevaluación del Protocolo de Pruebas  
+
+### Análisis crítico del protocolo de pruebas  
+Para estas pruebas, se llenó el recipiente lentamente con agua y se observaron las mediciones obtenidas y las alertas correspondientes. Además, se verificó que el sensor de lluvia tuviera contacto con el agua vertida, asegurando el correcto funcionamiento de ambos sensores de forma síncrona.  
+
+### Hallazgos relevantes  
+Las pruebas en un ambiente controlado fueron exitosas; sin embargo, en un entorno real se deben considerar factores externos que puedan afectar las mediciones, como animales o partes de árboles que puedan entrar en contacto con los sensores.  
+
+## 5. Conclusiones  
+- Uno de los principales retos fue ajustar el sensor ultrasónico para medir la distancia correcta en centímetros y determinar los intervalos de alerta (baja, media y alta).  
+- Otro desafío fue manejar los dos tipos de alerta, por lluvia y por nivel de agua, asegurando que una no se sobrepusiera a la otra.  
+
+## 6. Trabajo futuro  
+Para mejorar el sistema, se plantean las siguientes mejoras:  
+- **Optimización del sensor de lluvia**: Implementar un sistema de filtrado de señales para evitar falsas alarmas cuando el sensor esté húmedo pero no haya precipitación.  
+- **Integración con redes inalámbricas**: Conectar los sensores a una red IoT mediante Wi-Fi o LoRa para monitoreo remoto en tiempo real.  
+- **Desarrollo de una interfaz gráfica**: Crear una aplicación o dashboard web para visualizar los datos obtenidos y recibir notificaciones en caso de alerta.  
+- **Pruebas en entornos reales**: Ampliar la fase de pruebas en escenarios reales con condiciones climáticas diversas y presencia de elementos externos que puedan afectar las mediciones.  
+- **Consumo energético**: Optimizar el consumo energético del sistema para que pueda operar de manera autónoma con energía solar o baterías de larga duración.  
+
 # 6. Anexos
 * Código Fuente
 
