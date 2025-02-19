@@ -80,7 +80,8 @@ Alerta baja 🟢: Si la distancia es mayor a 10 cm, no se activa ninguna alarma.
 
 
 * Diagrama esquematico 
-![image](https://github.com/user-attachments/assets/5b2ddae6-f268-45aa-9891-bd457b6e1280)
+![Sensor de nivel de Agua](https://github.com/user-attachments/assets/80bc2616-d414-46e5-82fd-ec1a4eaee8ed)
+
 
 
 # 3. Configuración Experimental, Resultados y Análisis
