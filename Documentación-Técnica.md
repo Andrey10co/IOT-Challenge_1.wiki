@@ -120,7 +120,7 @@ Para mejorar el sistema, se plantean las siguientes mejoras:
 * Código Fuente
 
 
-`#include <LiquidCrystal.h>
+` include <LiquidCrystal.h>
 
 // Definición de pines de conexión para sensores y actuadores
 const int PinTrig = 7;        // Pin de activación del sensor ultrasónico
