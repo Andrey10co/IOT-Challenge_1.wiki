@@ -79,7 +79,9 @@ Alerta baja 🟢: Si la distancia es mayor a 10 cm, no se activa ninguna alarma.
 * * La duración de la alarma y la repetición de las alertas dependen del tiempo en que se mantenga el nivel crítico.
 
 
-* Diagramas UML de la solución y módulos
+* Diagrama esquematico 
+![image](https://github.com/user-attachments/assets/5b2ddae6-f268-45aa-9891-bd457b6e1280)
+
 
 # 3. Configuración Experimental, Resultados y Análisis
 ## Entornos de Pruebas
