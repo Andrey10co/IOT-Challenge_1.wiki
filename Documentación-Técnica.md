@@ -52,8 +52,9 @@ El sistema consta de los siguientes módulos:
 
 > * Buzzer: Activa una alarma sonora en caso de crecida del agua.
 
-
 *  Diagrama de bloques (hardware y software)
+
+![Diagrama bloques challenge drawio](https://github.com/user-attachments/assets/5fd0c7f0-7012-4525-a6ba-90da32a4f8e4)
 
 ## Desarrollo Teórico Modular
 
@@ -75,7 +76,6 @@ Alerta baja 🟢: Si la distancia es mayor a 10 cm, no se activa ninguna alarma.
 
 
 * Diagramas UML de la solución y módulos
-* Esquemáticos de Hardware
 
 # 3. Configuración Experimental, Resultados y Análisis
 ## Entornos de Pruebas
