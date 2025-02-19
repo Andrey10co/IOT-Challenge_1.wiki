@@ -73,9 +73,12 @@ Alerta baja 🟢: Si la distancia es mayor a 10 cm, no se activa ninguna alarma.
 * * Si el nivel del agua alcanza el umbral de alerta alta (menos de 6 cm), se activa el buzzer para emitir una señal sonora de advertencia.
 * * La duración de la alarma y la repetición de las alertas dependen del tiempo en que se mantenga el nivel crítico.
 
+* Esquemáticos de Hardware
+
+![Diagrama bloques challenge drawio](https://github.com/user-attachments/assets/50a2880c-8610-4b3d-b6f0-6de445435a71)
 
 * Diagramas UML de la solución y módulos
-* Esquemáticos de Hardware
+
 
 # 3. Configuración Experimental, Resultados y Análisis
 ## Entornos de Pruebas
