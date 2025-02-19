@@ -56,6 +56,10 @@ El sistema consta de los siguientes módulos:
 
 ![Diagrama bloques challenge drawio](https://github.com/user-attachments/assets/5fd0c7f0-7012-4525-a6ba-90da32a4f8e4)
 
+* Arquitectura IoT
+![Mapa conceptual](https://github.com/user-attachments/assets/30f3746a-b09f-4628-9e51-201b70dc2ec7)
+
+
 ## Desarrollo Teórico Modular
 
 ###  Criterios de diseño establecidos
